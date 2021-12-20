@@ -17,7 +17,7 @@ The fields in the header are shown below. For convenience I have given the field
 |20|uint16|endptr|Pointer to the end of the data|
 
 Two other fields are calculated from previous values:
-* startptr, the data start, for all platforms except BBC is set to is set to roomdata.
+* startptr, the starting room, for all platforms except BBC is set to is set to roomdata.
 * verbptr, the pointer to verbs, for all platforms except BBC and CPC is set to is set to roomdata + 2.
 
 After objptr, some platforms have different numbers of fields.
@@ -35,6 +35,6 @@ verbptr is set to 0x4140
 | Offset | Type | Name | Details | 
 |--------|------|------|---------|
 |16|uint16|dictptr|Pointer to dictionary|
-|18|uint16|startptr|Pointer to the start of data|
+|18|uint16|startptr|Pointer to the starting room|
 
 verbptr is set to 0
